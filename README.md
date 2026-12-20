@@ -28,8 +28,11 @@ pip install -r requirements.txt
 Dashboard dibuat menggunakan **Looker Studio** untuk memantau performa mahasiswa dan faktor-faktor yang berasosiasi dengan *dropout*.
 - **KPI Utama:** Total Students (`4,424`), Total Dropout (`1,421`), Total Enrolled (`794`), dan Dropout Rate pada mahasiswa berlabel akhir (`39.15%`).
 - **Link Dashboard:** [Dashboard Jaya Jaya Institut](https://datastudio.google.com/reporting/e7e10a72-8976-40f2-8529-99ef6acd5b7e)
+  
 ![Overview & Dropout Risk Factors Jaya Jaya Institut](riana_sk_dicoding-dashboard(1).png)
+
 ![Early Warning & Intervention Jaya Jaya Institut](riana_sk_dicoding-dashboard(2).png)
+
 ## Menjalankan Sistem Machine Learning
 Model terbaik dipilih berdasarkan validasi silang *5-fold StratifiedKFold* dengan fokus pada keseimbangan *Recall* dan *F1-score* kelas `Dropout`.
 
@@ -38,7 +41,7 @@ Model terbaik dipilih berdasarkan validasi silang *5-fold StratifiedKFold* denga
 streamlit run app.py
 ```
 
-**Link Prototipe (Streamlit Community Cloud):** `[tempel link Streamlit di sini]`
+**Link Prototipe (Streamlit Community Cloud):** [Jaya Jaya Institut](https://penerapan-data-science-jayainstitut.streamlit.app)
 
 ## Conclusion
 Dari 3.630 mahasiswa dengan status akhir yang tercatat (di luar 794 mahasiswa aktif berstatus `Enrolled`), sebanyak **1.421 mahasiswa (39,15%)** tercatat *dropout* dan **2.209 mahasiswa (60,85%)** berhasil lulus. Tingkat *dropout* tertinggi ditemukan pada mahasiswa yang menunggak biaya kuliah (`Tuition_fees_up_to_date = 0`: **94,03%** vs **30,66%**), berstatus debitur (**75,54%** vs **34,47%**), tidak menerima beasiswa (**48,37%** vs **13,83%**), laki-laki (**56,12%** vs **30,24%**), mengambil kelas malam (**50,74%** vs **37,68%**), serta tidak merantau (**45,94%** vs **33,57%**).
