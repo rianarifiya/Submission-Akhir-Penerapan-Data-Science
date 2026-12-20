@@ -29,9 +29,9 @@ Dashboard dibuat menggunakan **Looker Studio** untuk memantau performa mahasiswa
 - **KPI Utama:** Total Students (`4,424`), Total Dropout (`1,421`), Total Enrolled (`794`), dan Dropout Rate pada mahasiswa berlabel akhir (`39.15%`).
 - **Link Dashboard:** [Dashboard Jaya Jaya Institut](https://datastudio.google.com/reporting/e7e10a72-8976-40f2-8529-99ef6acd5b7e)
   
-![Overview & Dropout Risk Factors Jaya Jaya Institut](riana_sk_dicoding-dashboard(1).png)
+![Overview & Dropout Risk Factors Jaya Jaya Institut](riana_sk-dashboard-1.png)
 
-![Early Warning & Intervention Jaya Jaya Institut](riana_sk_dicoding-dashboard(2).png)
+![Early Warning & Intervention Jaya Jaya Institut](riana_sk-dashboard-2.png)
 
 ## Menjalankan Sistem Machine Learning
 Model terbaik dipilih berdasarkan validasi silang *5-fold StratifiedKFold* dengan fokus pada keseimbangan *Recall* dan *F1-score* kelas `Dropout`.
